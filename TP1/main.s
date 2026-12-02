@@ -1,6 +1,7 @@
 PROCESSOR 18F25K40
 #include <xc.inc>
 
+   
 ; Configuration ================================================================
 config FEXTOSC = OFF           ; Pas de source d'horloge externe
 config RSTOSC = HFINTOSC_64MHZ ; Horloge interne de 64 MHz
