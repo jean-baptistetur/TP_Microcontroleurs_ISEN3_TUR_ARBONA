@@ -24,8 +24,10 @@ goto Low_ISR
 ; Programme principal ==========================================================
 org 0x100   
 
+; Initialisation 
 init:
-    ; Initialisation    
+    bcf TRISC, 0
+    bsf LATC, 0
     goto loop
 
 loop:
